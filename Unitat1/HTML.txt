@@ -1,0 +1,13 @@
+<header>
+    <nav></nav>
+    <h1></h1>
+</header>
+<body>
+    <section></section>
+    <section></section>
+    <section>
+        <form></form>
+    </section>
+</body>
+<footer>
+</footer>
